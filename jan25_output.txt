@@ -1,0 +1,41 @@
+
+
+Employee ID	: XR517
+Untaxed Pay	: $464
+Taxed Pay	: $464
+
+Employee ID	: LF204
+Untaxed Pay	: $2314.5
+Taxed Pay	: $2061.1
+
+Employee ID	: BW839
+Untaxed Pay	: $964.25
+Taxed Pay	: $964.25
+
+Employee ID	: QV726
+Untaxed Pay	: $3872
+Taxed Pay	: $3307.1
+
+Employee ID	: DM452
+Untaxed Pay	: $1620
+Taxed Pay	: $1505.5
+
+Employee ID	: HT391
+Untaxed Pay	: $2363.5
+Taxed Pay	: $2100.3
+
+Employee ID	: KC148
+Untaxed Pay	: $3088
+Taxed Pay	: $2679.9
+
+Employee ID	: NZ670
+Untaxed Pay	: $1883
+Taxed Pay	: $1715.9
+
+Employee ID	: PG583
+Untaxed Pay	: $2276.8
+Taxed Pay	: $2030.94
+
+Employee ID	: XJ936
+Untaxed Pay	: $12
+Taxed Pay	: $12

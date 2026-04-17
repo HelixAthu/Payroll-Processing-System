@@ -1,0 +1,11 @@
+
+-----ENCOUNTERED ERRORS HAVE BEEN UPDATED BELOW-----
+Error occurred: DM444 is not a valid employee ID [file read on: Feb25.txt]
+Error occurred: AB212 is not a valid employee ID [file read on: Feb25.txt]
+Error occurred: ZZ212 is not a valid employee ID [file read on: Mar25.txt]
+Error occurred: Employee ID XR517 in file Apr25.txt has an incomplete entry. Their work hours has been set to zero.
+Error occurred: Employee ID BW839 in file Apr25.txt has an incomplete entry. Their work hours has been set to zero.
+Error occurred: Employee ID kc148 in file Apr25.txt has an incomplete entry. Their work hours has been set to zero.
+Error occurred: XX112 is not a valid employee ID [file read on: Apr25.txt]
+Error occurred: DM444 is not a valid employee ID [file read on: May25.txt]
+Error occurred: AB212 is not a valid employee ID [file read on: May25.txt]
